@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKPD Visual Tech Information and Infographics</title>
+    <style>
+        @media print {
+            body { margin: 0; }
+            .page-break { page-break-after: always; }
+            .no-print { display: none; }
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 210mm;
+            margin: 0 auto;
+            background: white;
+            padding: 20mm;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 4px solid #2c3e50;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .header h1 {
+            color: #2c3e50;
+            font-size: 24px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .header h2 {
+            color: #3498db;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .info-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            font-size: 14px;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: center;
+        }
+        
+        .info-item strong {
+            min-width: 120px;
+        }
+        
+        .input-line {
+            flex: 1;
+            border-bottom: 1px solid rgba(255,255,255,0.5);
+            margin-left: 10px;
+            height: 25px;
+        }
+        
+        .objectives {
+            background: #e8f5e9;
+            border-left: 5px solid #4caf50;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        
+        .objectives h3 {
+            color: #2e7d32;
+            font-size: 18px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .objectives ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .objectives li {
+            padding: 5px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .objectives li:before {
+            content: "☐";
+            position: absolute;
+            left: 0;
+            color: #4caf50;
+            font-size: 18px;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            background: #fafafa;
+        }
+        
+        .section-header {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin: -20px -20px 15px -20px;
+            font-size: 18px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-header .emoji {
+            font-size: 24px;
+            margin-right: 10px;
+        }
+        
+        .question-box {
+            background: white;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .question-box h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .answer-line {
+            border-bottom: 1px solid #bdc3c7;
+            min-height: 30px;
+            margin: 5px 0;
+            padding: 5px;
+        }
+        
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        tr:hover {
+            background: #f5f5f5;
+        }
+        
+        .infographic {
+            background: white;
+            border: 3px solid #3498db;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .infographic-title {
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .bar-chart {
+            margin: 20px 0;
+        }
+        
+        .bar-item {
+            margin-bottom: 15px;
+        }
+        
+        .bar-label {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .bar-container {
+            background: #ecf0f1;
+            height: 40px;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .bar-fill {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            padding-left: 15px;
+            color: white;
+            font-weight: 600;
+            border-radius: 20px;
+            transition: width 0.3s ease;
+        }
+        
+        .python { background: linear-gradient(135deg, #3776ab 0%, #ffd343 100%); }
+        .javascript { background: linear-gradient(135deg, #f7df1e 0%, #f0db4f 100%); color: #333 !important; }
+        .java { background: linear-gradient(135deg, #f89820 0%, #5382a1 100%); }
+        .cpp { background: linear-gradient(135deg, #00599c 0%, #004482 100%); }
+        .others { background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%); }
+        
+        .icons {
+            font-size: 14px;
+            color: #7f8c8d;
+            margin-top: 5px;
+            padding-left: 15px;
+        }
+        
+        .text-content {
+            background: #fff9e6;
+            border-left: 4px solid #f39c12;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+            line-height: 1.8;
+        }
+        
+        .checkbox-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin: 10px 0;
+        }
+        
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            padding: 8px;
+            background: white;
+            border-radius: 5px;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .checkbox-item input {
+            margin-right: 10px;
+            width: 18px;
+            height: 18px;
+        }
+        
+        .chart-area {
+            background: white;
+            border: 2px dashed #3498db;
+            min-height: 250px;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        
+        .vocab-box {
+            background: white;
+            border: 2px solid #9b59b6;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .reflection-box {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        
+        .star-rating {
+            font-size: 24px;
+            color: #f39c12;
+            letter-spacing: 5px;
+        }
+        
+        .assessment-box {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        
+        .signature-area {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .signature-box {
+            border: 2px dashed #95a5a6;
+            border-radius: 5px;
+            padding: 15px;
+            text-align: center;
+            background: white;
+        }
+        
+        .btn-print {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+        
+        .btn-print:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0,0,0,0.3);
+        }
+        
+        .page-break {
+            margin: 40px 0;
+            border-bottom: 2px dashed #bdc3c7;
+            padding-bottom: 20px;
+        }
+        
+        .highlight-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .group-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-right: 10px;
+        }
+        
+        .group-1 { background: #e3f2fd; color: #1976d2; }
+        .group-2 { background: #f3e5f5; color: #7b1fa2; }
+        .group-3 { background: #e8f5e9; color: #388e3c; }
+        .group-4 { background: #fff3e0; color: #f57c00; }
+    </style>
+</head>
+<body>
+    <button class="btn-print no-print" onclick="window.print()">🖨️ Print LKPD</button>
+    
+    <div class="container">
+        <!-- HEADER -->
+        <div class="header">
+            <h1>📋 Lembar Kerja Peserta Didik (LKPD)</h1>
+            <h2>VISUAL TECH INFORMATION AND INFOGRAPHICS</h2>
+        </div>
+        
+        <!-- INFO BOX -->
+        <div class="info-box">
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>Mata Pelajaran:</strong>
+                    <span style="margin-left: 10px;">Bahasa Inggris</span>
+                </div>
+                <div class="info-item">
+                    <strong>Kelas/Semester:</strong>
+                    <span style="margin-left: 10px;">XI / 1</span>
+                </div>
+                <div class="info-item">
+                    <strong>Materi:</strong>
+                    <span style="margin-left: 10px;">Multimodal Text - Tech Infographics</span>
+                </div>
+                <div class="info-item">
+                    <strong>Alokasi Waktu:</strong>
+                    <span style="margin-left: 10px;">120 menit</span>
+                </div>
+                <div class="info-item">
+                    <strong>Nama Siswa:</strong>
+                    <div class="input-line"></div>
+                </div>
+                <div class="info-item">
+                    <strong>Kelas:</strong>
+                    <div class="input-line" style="max-width: 100px;"></div>
+                    <strong style="margin-left: 20px;">Tanggal:</strong>
+                    <div class="input-line" style="max-width: 150px;"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- OBJECTIVES -->
+        <div class="objectives">
+            <h3>🎯 LEARNING OBJECTIVES</h3>
+            <p style="margin-bottom: 10px;">Setelah mempelajari materi ini, saya dapat:</p>
+            <ul>
+                <li>Memahami kosakata visual information dalam teknologi</li>
+                <li>Menganalisis infografis tentang bahasa pemrograman</li>
+                <li>Membaca dan menginterpretasi data visual</li>
+                <li>Membuat analisis sederhana dari informasi visual</li>
+            </ul>
+        </div>
+        
+        <!-- PART 1: WARM-UP -->
+        <div class="section">
+            <div class="section-header">
+                <span class="emoji">🔥</span> PART 1: WARM-UP ACTIVITY (10 menit)
+            </div>
+            
+            <h3 style="color: #2c3e50; margin-bottom: 15px;">Job Advertisement Sharing</h3>
+            
+            <div class="question-box">
+                <h4>1. Job title yang saya temukan:</h4>
+                <div class="answer-line"></div>
+            </div>
+            
+            <div class="question-box">
+                <h4>2. Tech skills yang dibutuhkan:</h4>
+                <div class="answer-line"></div>
+                <div class="answer-line"></div>
+                <div class="answer-line"></div>
+            </div>
+            
+            <div class="question-box">
+                <h4>3. Programming language yang disebutkan:</h4>
+                <div class="answer-line"></div>
+            </div>
+            
+            <div class="highlight-box">
+                <strong>💭 Discussion Question:</strong> Apakah ada pola skills yang sering muncul di berbagai job advertisements?
+                <div class="answer-line"></div>
+                <div class="answer-line"></div>
+            </div>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- PART 2: VOCABULARY -->
+        <div class="section">
+            <div class="section-header">
+                <span class="emoji">📚</span> PART 2: VISUAL INFORMATION VOCABULARY (20 menit)
+            </div>
+            
+            <h3 style="color: #2c3e50; margin-bottom: 15px;">A. Match the Visual Elements!</h3>
+            <p style="margin-bottom: 15px;">Cocokkan istilah dengan definisinya:</p>
+            
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 10%; text-align: center;">No</th>
+                            <th style="width: 25%;">Visual Term</th>
+                            <th style="width: 15%; text-align: center;">Answer</th>
+                            <th style="width: 50%;">Definition</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="text-align: center;">1</td>
+                            <td><strong>Chart</strong></td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                            <td>a) A small picture that represents something</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">2</td>
+                            <td><strong>Graph</strong></td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                            <td>b) A number out of 100 (%)</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">3</td>
+                            <td><strong>Diagram</strong></td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                            <td>c) A visual way to show information using bars or lines</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">4</td>
+                            <td><strong>Icon</strong></td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                            <td>d) A drawing that shows how something works</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">5</td>
+                            <td><strong>Percentage</strong></td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                            <td>e) Numerical data or facts</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">6</td>
+                            <td><strong>Statistics</strong></td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                            <td>f) A visual that shows relationships between numbers</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <h3 style="color: #2c3e50; margin: 25px 0 15px 0;">B. Visual Components Vocabulary</h3>
+            <div class="vocab-box">
+                <p style="text-align: center; background: #9b59b6; color: white; padding: 10px; border-radius: 5px; margin-bottom: 15px;">
+                    <strong>Word Bank:</strong> arrow | color coding | layout | trend | ranking | comparison
+                </p>
+                
+                <div class="question-box">
+                    <p>1. The <div class="answer-line" style="display: inline-block; width: 150px;"></div> shows which programming language is first, second, and third.</p>
+                </div>
+                
+                <div class="question-box">
+                    <p>2. Red and blue <div class="answer-line" style="display: inline-block; width: 150px;"></div> helps us see different categories.</p>
+                </div>
+                
+                <div class="question-box">
+                    <p>3. The <div class="answer-line" style="display: inline-block; width: 150px;"></div> points to important information.</p>
+                </div>
+                
+                <div class="question-box">
+                    <p>4. The <div class="answer-line" style="display: inline-block; width: 150px;"></div> of the infographic is clean and easy to read.</p>
+                </div>
+                
+                <div class="question-box">
+                    <p>5. This graph shows a <div class="answer-line" style="display: inline-block; width: 150px;"></div> of increasing Python users.</p>
+                </div>
+                
+                <div class="question-box">
+                    <p>6. The chart makes a <div class="answer-line" style="display: inline-block; width: 150px;"></div> between four languages.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- PART 3: INFOGRAPHIC ANALYSIS -->
+        <div class="section">
+            <div class="section-header">
+                <span class="emoji">📊</span> PART 3: INFOGRAPHIC ANALYSIS (40 menit)
+            </div>
+            
+            <div class="infographic">
+                <div class="infographic-title">
+                    MOST POPULAR PROGRAMMING LANGUAGES 2024
+                </div>
+                
+                <div class="bar-chart">
+                    <div class="bar-item">
+                        <div class="bar-label">
+                            <span><strong>Python</strong></span>
+                            <span><strong>35%</strong></span>
+                        </div>
+                        <div class="bar-container">
+                            <div class="bar-fill python" style="width: 35%;">35%</div>
+                        </div>
+                        <div class="icons">💡 AI | 📊 Data Science | 🌐 Web Development</div>
+                    </div>
+                    
+                    <div class="bar-item">
+                        <div class="bar-label">
+                            <span><strong>JavaScript</strong></span>
+                            <span><strong>30%</strong></span>
+                        </div>
+                        <div class="bar-container">
+                            <div class="bar-fill javascript" style="width: 30%;">30%</div>
+                        </div>
+                        <div class="icons">🌐 Websites | 📱 Mobile Apps</div>
+                    </div>
+                    
+                    <div class="bar-item">
+                        <div class="bar-label">
+                            <span><strong>Java</strong></span>
+                            <span><strong>25%</strong></span>
+                        </div>
+                        <div class="bar-container">
+                            <div class="bar-fill java" style="width: 25%;">25%</div>
+                        </div>
+                        <div class="icons">🏢 Enterprise Software | 📱 Android Apps</div>
+                    </div>
+                    
+                    <div class="bar-item">
+                        <div class="bar-label">
+                            <span><strong>C++</strong></span>
+                            <span><strong>15%</strong></span>
+                        </div>
+                        <div class="bar-container">
+                            <div class="bar-fill cpp" style="width: 15%;">15%</div>
+                        </div>
+                        <div class="icons">🎮 Games | 💻 System Programming</div>
+                    </div>
+                    
+                    <div class="bar-item">
+                        <div class="bar-label">
+                            <span><strong>Others</strong></span>
+                            <span><strong>10%</strong></span>
+                        </div>
+                        <div class="bar-container">
+                            <div class="bar-fill others" style="width: 10%;">10%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-content">
+                    <p style="margin-bottom: 10px;">
+                        <strong>Python</strong> continues to be the most popular programming language among developers worldwide. Its simple syntax makes it perfect for beginners and powerful enough for advanced projects.
+                    </p>
+                    <p style="margin-bottom: 10px;">
+                        <strong>JavaScript</strong> remains essential for web development, while <strong>Java</strong> stays strong in enterprise applications. <strong>C++</strong> is still important for game development and system programming.
+                    </p>
+                    <p>
+                        For <strong>TJKT students</strong>, learning Python or JavaScript first is recommended. Both languages have many job opportunities and online learning resources.
+                    </p>
+                </div>
+            </div>
+            
+            <h3 style="color: #2c3e50; margin: 25px 0 15px 0;">A. Data Reading Questions</h3>
+            
+            <div class="question-box">
+                <h4>1. What percentage of developers use Python?</h4>
+                <p>Answer: <div class="answer-line" style="display: inline-block; width: calc(100% - 80px);"></div></p>
+            </div>
+            
+            <div class="question-box">
+                <h4>2. Which programming language is in second place?</h4>
+                <p>Answer: <div class="answer-line" style="display: inline-block; width: calc(100% - 80px);"></div></p>
+            </div>
+            
+            <div class="question-box">
+                <h4>3. What is the percentage difference between Python and C++?</h4>
+                <p>Calculation: _____ % - _____ % = _____ %</p>
+            </div>
+            
+            <div class="question-box">
+                <h4>4. List the languages from most to least popular:</h4>
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px;">
+                    <p>1st: <div class="answer-line" style="display: inline-block; width: 150px;"></div></p>
+                    <p>4th: <div class="answer-line" style="display: inline-block; width: 150px;"></div></p>
+                    <p>2nd: <div class="answer-line" style="display: inline-block; width: 150px;"></div></p>
+                    <p>5th: <div class="answer-line" style="display: inline-block; width: 150px;"></div></p>
+                    <p>3rd: <div class="answer-line" style="display: inline-block; width: 150px;"></div></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- PART 3 CONTINUED -->
+        <div class="section">
+            <h3 style="color: #2c3e50; margin-bottom: 15px;">B. Visual Interpretation</h3>
+            <p style="margin-bottom: 15px;">Complete the table dengan informasi dari infographic:</p>
+            
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Programming Language</th>
+                            <th>Uses/Applications</th>
+                            <th style="text-align: center; width: 120px;">Percentage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Python</strong></td>
+                            <td>
+                                1. <div class="answer-line"></div>
+                                2. <div class="answer-line"></div>
+                                3. <div class="answer-line"></div>
+                            </td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td><strong>JavaScript</strong></td>
+                            <td>
+                                1. <div class="answer-line"></div>
+                                2. <div class="answer-line"></div>
+                            </td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Java</strong></td>
+                            <td>
+                                1. <div class="answer-line"></div>
+                                2. <div class="answer-line"></div>
+                            </td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td><strong>C++</strong></td>
+                            <td>
+                                1. <div class="answer-line"></div>
+                                2. <div class="answer-line"></div>
+                            </td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <h3 style="color: #2c3e50; margin: 25px 0 15px 0;">C. Comparison Analysis</h3>
+            <p style="margin-bottom: 15px;">Circle the correct answer:</p>
+            
+            <div class="question-box">
+                <p><strong>1. Which language is most popular?</strong></p>
+                <p style="margin-left: 20px;">a) JavaScript &nbsp;&nbsp; b) Python &nbsp;&nbsp; c) Java &nbsp;&nbsp; d) C++</p>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>2. C++ is mainly used for:</strong></p>
+                <p style="margin-left: 20px;">a) Web development &nbsp;&nbsp; b) Games and system programming</p>
+                <p style="margin-left: 20px;">c) Mobile apps &nbsp;&nbsp; d) Data science</p>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>3. For TJKT students, the recommended languages are:</strong></p>
+                <p style="margin-left: 20px;">a) Python and Java &nbsp;&nbsp; b) JavaScript and C++</p>
+                <p style="margin-left: 20px;">c) Python and JavaScript &nbsp;&nbsp; d) Java and C++</p>
+            </div>
+            
+            <div class="question-box">
+                <p><strong>4. Java is strong in:</strong></p>
+                <p style="margin-left: 20px;">a) Game development &nbsp;&nbsp; b) Enterprise applications</p>
+                <p style="margin-left: 20px;">c) Data science &nbsp;&nbsp; d) System programming</p>
+            </div>
+            
+            <h3 style="color: #2c3e50; margin: 25px 0 15px 0;">D. True or False</h3>
+            <p style="margin-bottom: 15px;">Baca pernyataan dan tulis <strong>T (True)</strong> atau <strong>F (False):</strong></p>
+            
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 10%; text-align: center;">No</th>
+                            <th>Statement</th>
+                            <th style="width: 15%; text-align: center;">T/F</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="text-align: center;">1</td>
+                            <td>Python is the most popular programming language</td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">2</td>
+                            <td>C++ has a higher percentage than Java</td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">3</td>
+                            <td>JavaScript is used for websites and mobile apps</td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">4</td>
+                            <td>Python is only for advanced programmers</td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">5</td>
+                            <td>Both Python and JavaScript have many job opportunities</td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center;">6</td>
+                            <td>Java is used for Android app development</td>
+                            <td style="text-align: center;"><div class="answer-line"></div></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- PART 4: CREATING VISUAL ANALYSIS -->
+        <div class="section">
+            <div class="section-header">
+                <span class="emoji">🎨</span> PART 4: CREATING VISUAL ANALYSIS (25 menit)
+            </div>
+            
+            <h3 style="color: #2c3e50; margin-bottom: 15px;">A. My Programming Language Preference Chart</h3>
+            <p style="margin-bottom: 15px;"><strong>Create your own simple bar chart tentang programming language preferences di kelas Anda!</strong></p>
+            
+            <div class="highlight-box">
+                <p><strong>Step 1:</strong> Survey 5 teman Anda. Ask: "Which programming language do you want to learn?"</p>
+            </div>
+            
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 50%;">Student Name</th>
+                            <th>Preferred Language</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1.</td><td><div class="answer-line"></div></td></tr>
+                        <tr><td>2.</td><td><div class="answer-line"></div></td></tr>
+                        <tr><td>3.</td><td><div class="answer-line"></div></td></tr>
+                        <tr><td>4.</td><td><div class="answer-line"></div></td></tr>
+                        <tr><td>5.</td><td><div class="answer-line"></div></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="highlight-box" style="margin-top: 20px;">
+                <p><strong>Step 2:</strong> Count the results:</p>
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px;">
+                    <p>• Python: _____ students</p>
+                    <p>• C++: _____ students</p>
+                    <p>• JavaScript: _____ students</p>
+                    <p>• Others: _____ students</p>
+                    <p>• Java: _____ students</p>
+                </div>
+            </div>
+            
+            <div class="highlight-box" style="margin-top: 20px;">
+                <p style="margin-bottom: 10px;"><strong>Step 3:</strong> Draw your bar chart here:</p>
+                <div class="chart-area">
+                    Draw your horizontal bar chart here<br>
+                    (Include language names, bars, and student numbers)
+                </div>
+            </div>
+            
+            <h3 style="color: #2c3e50; margin: 25px 0 15px 0;">B. Personal Analysis</h3>
+            
+            <div class="question-box">
+                <h4>1. Which language do YOU want to learn first? Why?</h4>
+                <div class="answer-line"></div>
+                <div class="answer-line"></div>
+            </div>
+            
+            <div class="question-box">
+                <h4>2. Compare your class preferences dengan the global infographic. Are they similar or different?</h4>
+                <div class="answer-line"></div>
+                <div class="answer-line"></div>
+            </div>
+            
+            <div class="question-box">
+                <h4>3. What factors influenced your choice? (Check all that apply)</h4>
+                <div class="checkbox-grid">
+                    <div class="checkbox-item">
+                        <input type="checkbox"> Job opportunities
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox"> Easy to learn
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox"> Personal interest
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox"> Friend's recommendation
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox"> Future career plans
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox"> Other: <div class="answer-line" style="display: inline-block; width: 100px;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- PART 5: GROUP ANALYSIS PROJECT -->
+        <div class="section">
+            <div class="section-header">
+                <span class="emoji">👥</span> PART 5: GROUP ANALYSIS PROJECT (25 menit)
+            </div>
+            
+            <div style="margin-bottom: 20px;">
+                <p style="margin-bottom: 10px;"><strong>Your group number:</strong></p>
+                <div class="checkbox-grid">
+                    <div class="checkbox-item">
+                        <input type="checkbox"> <span class="group-badge group-1">Group 1</span>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox"> <span class="group-badge group-2">Group 2</span>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox"> <span class="group-badge group-3">Group 3</span>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox"> <span class="group-badge group-4">Group 4</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background: white; padding: 15px; border-radius: 10px; border: 2px solid #3498db;">
+                <p><strong>Group members:</strong></p>
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px;">
+                    <p>1. <div class="answer-line" style="display: inline-block; width: calc(100% - 30px);"></div></p>
+                    <p>3. <div class="answer-line" style="display: inline-block; width: calc(100% - 30px);"></div></p>
+                    <p>2. <div class="answer-line" style="display: inline-block; width: calc(100% - 30px);"></div></p>
+                    <p>4. <div class="answer-line" style="display: inline-block; width: calc(100% - 30px);"></div></p>
+                </div>
+            </div>
+            
+            <!-- GROUP 1 TASK -->
+            <div style="border: 3px solid #1976d2; border-radius: 10px; padding: 20px; margin: 20px 0; background: #e3f2fd;">
+                <h3 style="color: #1976d2; margin-bottom: 15px;">📌 GROUP 1: Language Popularity Ranking</h3>
+                <p style="margin-bottom: 15px;"><strong>Task:</strong> Analyze the ranking system in the infographic</p>
+                
+                <div class="question-box">
+                    <h4>1. Create a ranking table dengan detail:</h4>
+                    <div class="table-wrapper" style="margin-top: 10px;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th style="text-align: center;">Rank</th>
+                                    <th>Language</th>
+                                    <th style="text-align: center;">Percentage</th>
+                                    <th style="text-align: center;">Difference from #1</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="text-align: center;">1st</td>
+                                    <td><div class="answer-line"></div></td>
+                                    <td style="text-align: center;"><div class="answer-line"></div></td>
+                                    <td style="text-align: center;">0%</td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: center;">2nd</td>
+                                    <td><div class="answer-line"></div></td>
+                                    <td style="text-align: center;"><div class="answer-line"></div></td>
+                                    <td style="text-align: center;"><div class="answer-line"></div></td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: center;">3rd</td>
+                                    <td><div class="answer-line"></div></td>
+                                    <td style="text-align: center;"><div class="answer-line"></div></td>
+                                    <td style="text-align: center;"><div class="answer-line"></div></td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: center;">4th</td>
+                                    <td><div class="answer-line"></div></td>
+                                    <td style="text-align: center;"><div class="answer-line"></div></td>
+                                    <td style="text-align: center;"><div class="answer-line"></div></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="question-box">
+                    <h4>2. What does the ranking tell us about developer preferences?</h4>
+                    <div class="answer-line"></div>
+                    <div class="answer-line"></div>
+                </div>
+                
+                <div class="question-box">
+                    <h4>3. If Python grows 5% next year, what will be its new percentage?</h4>
+                    <p>Calculation: <div class="answer-line" style="display: inline-block; width: 300px;"></div></p>
+                </div>
+            </div>
+            
+            <!-- GROUP 2 TASK -->
+            <div style="border: 3px solid #7b1fa2; border-radius: 10px; padding: 20px; margin: 20px 0; background: #f3e5f5;">
+                <h3 style="color: #7b1fa2; margin-bottom: 15px;">📌 GROUP 2: Language Uses and Applications</h3>
+                <p style="margin-bottom: 15px;"><strong>Task:</strong> Analyze the different applications of each language</p>
+                
+                <div class="question-box">
+                    <h4>1. Categorize languages by their main use:</h4>
+                    
+                    <div style="margin: 15px 0;">
+                        <p><strong>Web Development:</strong></p>
+                        <p>• Languages: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                        <p>• Why suitable: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                    </div>
+                    
+                    <div style="margin: 15px 0;">
+                        <p><strong>Mobile Apps:</strong></p>
+                        <p>• Languages: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                        <p>• Why suitable: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                    </div>
+                    
+                    <div style="margin: 15px 0;">
+                        <p><strong>Games:</strong></p>
+                        <p>• Languages: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                        <p>• Why suitable: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                    </div>
+                    
+                    <div style="margin: 15px 0;">
+                        <p><strong>Enterprise/Business:</strong></p>
+                        <p>• Languages: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                        <p>• Why suitable: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                    </div>
+                </div>
+                
+                <div class="question-box">
+                    <h4>2. Which language has the MOST diverse applications?</h4>
+                    <p>Answer: <div class="answer-line" style="display: inline-block; width: 300px;"></div></p>
+                </div>
+                
+                <div class="question-box">
+                    <h4>3. For a TJKT student interested in making mobile apps, which languages should they learn?</h4>
+                    <div class="answer-line"></div>
+                </div>
+            </div>
+            
+            <!-- GROUP 3 TASK -->
+            <div style="border: 3px solid #388e3c; border-radius: 10px; padding: 20px; margin: 20px 0; background: #e8f5e9;">
+                <h3 style="color: #388e3c; margin-bottom: 15px;">📌 GROUP 3: Recommendations for Beginners</h3>
+                <p style="margin-bottom: 15px;"><strong>Task:</strong> Analyze why Python and JavaScript are recommended</p>
+                
+                <div class="question-box">
+                    <h4>1. List the reasons mentioned in the text:</h4>
+                    
+                    <div style="margin: 15px 0;">
+                        <p><strong>Python:</strong></p>
+                        <p>• Reason 1: <div class="answer-line" style="display: inline-block; width: calc(100% - 100px);"></div></p>
+                        <p>• Reason 2: <div class="answer-line" style="display: inline-block; width: calc(100% - 100px);"></div></p>
+                    </div>
+                    
+                    <div style="margin: 15px 0;">
+                        <p><strong>JavaScript:</strong></p>
+                        <p>• Reason 1: <div class="answer-line" style="display: inline-block; width: calc(100% - 100px);"></div></p>
+                        <p>• Reason 2: <div class="answer-line" style="display: inline-block; width: calc(100% - 100px);"></div></p>
+                    </div>
+                </div>
+                
+                <div class="question-box">
+                    <h4>2. Find 2 additional reasons (from your own knowledge/research):</h4>
+                    <p>• Python: <div class="answer-line" style="display: inline-block; width: calc(100% - 90px);"></div></p>
+                    <p>• JavaScript: <div class="answer-line" style="display: inline-block; width: calc(100% - 110px);"></div></p>
+                </div>
+                
+                <div class="question-box">
+                    <h4>3. Create a simple recommendation guide:</h4>
+                    <p style="margin-bottom: 10px;"><strong>"If you want to learn..."</strong></p>
+                    <p>• AI and Data Science → Learn: <div class="answer-line" style="display: inline-block; width: 200px;"></div></p>
+                    <p>• Website Development → Learn: <div class="answer-line" style="display: inline-block; width: 200px;"></div></p>
+                    <p>• Android Apps → Learn: <div class="answer-line" style="display: inline-block; width: 200px;"></div></p>
+                    <p>• Games → Learn: <div class="answer-line" style="display: inline-block; width: 200px;"></div></p>
+                </div>
+            </div>
+            
+            <!-- GROUP 4 TASK -->
+            <div style="border: 3px solid #f57c00; border-radius: 10px; padding: 20px; margin: 20px 0; background: #fff3e0;">
+                <h3 style="color: #f57c00; margin-bottom: 15px;">📌 GROUP 4: Career Implications</h3>
+                <p style="margin-bottom: 15px;"><strong>Task:</strong> Analyze job opportunities untuk each language</p>
+                
+                <div class="question-box">
+                    <h4>1. Match languages dengan job titles:</h4>
+                    <div style="background: #fff9e6; padding: 10px; border-radius: 5px; margin: 10px 0;">
+                        <p><strong>Job Titles:</strong> Web Developer • Data Scientist • Mobile App Developer • Game Programmer • Android Developer • AI Engineer</p>
+                    </div>
+                    
+                    <div class="table-wrapper" style="margin-top: 15px;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Programming Language</th>
+                                    <th>Possible Job Titles</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Python</strong></td>
+                                    <td>
+                                        1. <div class="answer-line"></div>
+                                        2. <div class="answer-line"></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>JavaScript</strong></td>
+                                    <td>
+                                        1. <div class="answer-line"></div>
+                                        2. <div class="answer-line"></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Java</strong></td>
+                                    <td>
+                                        1. <div class="answer-line"></div>
+                                        2. <div class="answer-line"></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>C++</strong></td>
+                                    <td>
+                                        1. <div class="answer-line"></div>
+                                        2. <div class="answer-line"></div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="question-box">
+                    <h4>2. Based on the infographic, which language offers the MOST job opportunities?</h4>
+                    <p>Answer: <div class="answer-line" style="display: inline-block; width: 250px;"></div></p>
+                    <p>Why: <div class="answer-line" style="display: inline-block; width: calc(100% - 50px);"></div></p>
+                </div>
+                
+                <div class="question-box">
+                    <h4>3. Career advice untuk TJKT students (Write 3 sentences):</h4>
+                    <div class="answer-line"></div>
+                    <div class="answer-line"></div>
+                    <div class="answer-line"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- GROUP PRESENTATION NOTES -->
+        <div class="section">
+            <div class="section-header">
+                <span class="emoji">📋</span> GROUP PRESENTATION NOTES
+            </div>
+            
+            <p style="margin-bottom: 15px;">Saat kelompok lain presentasi, catat poin-poin penting:</p>
+            
+            <div class="question-box" style="border-left-color: #1976d2;">
+                <h4>📘 Group 1 Presentation (Popularity Ranking):</h4>
+                <p>• Key finding: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                <p>• Interesting fact: <div class="answer-line" style="display: inline-block; width: calc(100% - 140px);"></div></p>
+            </div>
+            
+            <div class="question-box" style="border-left-color: #7b1fa2;">
+                <h4>📗 Group 2 Presentation (Uses & Applications):</h4>
+                <p>• Key finding: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                <p>• Interesting fact: <div class="answer-line" style="display: inline-block; width: calc(100% - 140px);"></div></p>
+            </div>
+            
+            <div class="question-box" style="border-left-color: #388e3c;">
+                <h4>📕 Group 3 Presentation (Beginner Recommendations):</h4>
+                <p>• Key finding: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                <p>• Interesting fact: <div class="answer-line" style="display: inline-block; width: calc(100% - 140px);"></div></p>
+            </div>
+            
+            <div class="question-box" style="border-left-color: #f57c00;">
+                <h4>📙 Group 4 Presentation (Career Implications):</h4>
+                <p>• Key finding: <div class="answer-line" style="display: inline-block; width: calc(100% - 120px);"></div></p>
+                <p>• Interesting fact: <div class="answer-line" style="display: inline-block; width: calc(100% - 140px);"></div></p>
+            </div>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- PART 6: REFLECTION -->
+        <div class="section">
+            <div class="section-header">
+                <span class="emoji">🤔</span> PART 6: REFLECTION (10 menit)
+            </div>
+            
+            <h3 style="color: #2c3e50; margin-bottom: 15px;">A. Visual Literacy Reflection</h3>
+            
+            <div class="reflection-box">
+                <div class="question-box" style="background: white;">
+                    <h4>1. How do infographics help you understand information better than just text?</h4>
+                    <div class="answer-line"></div>
+                    <div class="answer-line"></div>
+                    <div class="answer-line"></div>
+                </div>
+                
+                <div class="question-box" style="background: white;">
+                    <h4>2. What visual elements were MOST helpful in the infographic?</h4>
+                    <div class="checkbox-grid">
+                        <div class="checkbox-item">
+                            <input type="checkbox"> Bar chart/percentages
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox"> Icons showing uses
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox"> Color coding
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox"> Layout/organization
+                        </div>
+                        <div class="checkbox-item" style="grid-column: 1 / -1;">
+                            <input type="checkbox"> All of the above
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="question-box" style="background: white;">
+                    <h4>3. Which is easier for you to understand?</h4>
+                    <div style="margin: 10px 0;">
+                        <label style="display: block; padding: 5px 0;">
+                            <input type="radio" name="understanding" style="margin-right: 10px;"> Text only
+                        </label>
+                        <label style="display: block; padding: 5px 0;">
+                            <input type="radio" name="understanding" style="margin-right: 10px;"> Visuals only
+                        </label>
+                        <label style="display: block; padding: 5px 0;">
+                            <input type="radio" name="understanding" style="margin-right: 10px;"> Text + Visuals combined (multimodal)
+                        </label>
+                    </div>
+                    <p style="margin-top: 10px;">Why? <div class="answer-line" style="display: inline-block; width: calc(100% - 60px);"></div></p>
+                </div>
+            </div>
+            
+            <h3 style="color: #2c3e50; margin: 25px 0 15px 0;">B. Information Synthesis</h3>
+            
+            <div class="question-box">
+                <h4>Complete the summary: "From this lesson, I learned that..."</h4>
+                
+                <div style="margin: 15px 0;">
+                    <p><strong>1. About visual information:</strong></p>
+                    <div class="answer-line"></div>
+                    <div class="answer-line"></div>
+                </div>
+                
+                <div style="margin: 15px 0;">
+                    <p><strong>2. About programming languages:</strong></p>
+                    <div class="answer-line"></div>
+                    <div class="answer-line"></div>
+                </div>
+                
+                <div style="margin: 15px 0;">
+                    <p><strong>3. About reading infographics:</strong></p>
+                    <div class="answer-line"></div>
+                    <div class="answer-line"></div>
+                </div>
+            </div>
+            
+            <h3 style="color: #2c3e50; margin: 25px 0 15px 0;">C. Self-Assessment</h3>
+            <p style="margin-bottom: 15px;">Rate your understanding (color the stars ⭐ = 1 to 5 stars):</p>
+            
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Skill</th>
+                            <th style="text-align: center; width: 200px;">Rating</th>
+                            <th style="width: 250px;">Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Understanding visual vocabulary</td>
+                            <td style="text-align: center;"><span class="star-rating">☆☆☆☆☆</span></td>
+                            <td><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td>Reading infographic data</td>
+                            <td style="text-align: center;"><span class="star-rating">☆☆☆☆☆</span></td>
+                            <td><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td>Interpreting charts and graphs</td>
+                            <td style="text-align: center;"><span class="star-rating">☆☆☆☆☆</span></td>
+                            <td><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td>Analyzing visual-text relationships</td>
+                            <td style="text-align: center;"><span class="star-rating">☆☆☆☆☆</span></td>
+                            <td><div class="answer-line"></div></td>
+                        </tr>
+                        <tr>
+                            <td>Creating simple visual analysis</td>
+                            <td style="text-align: center;"><span class="star-rating">☆☆☆☆☆</span></td>
